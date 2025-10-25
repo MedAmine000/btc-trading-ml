@@ -1,0 +1,58 @@
+# Bitcoin Trading Analysis Project - Global Dependencies
+# Compatible with Python 3.8-3.11
+
+# Core Machine Learning
+tensorflow[cuda]>=2.15.0,<2.21.0  # Deep learning framework with GPU support
+numpy>=1.21.0,<1.27.0             # Numerical computing
+pandas>=1.5.0,<2.1.0              # Data manipulation and analysis
+scikit-learn>=1.3.0,<1.4.0        # Machine learning utilities
+scipy>=1.9.0                      # Scientific computing
+
+# Data Processing and Storage
+pyarrow>=8.0.0                    # Fast columnar data storage
+joblib>=1.3.0                     # Efficient serialization
+
+# Visualization and Dashboard
+matplotlib>=3.6.0                 # Plotting and visualization
+plotly>=5.0.0                     # Interactive plots
+streamlit>=1.28.0                 # Web dashboard framework
+
+# Technical Analysis (Optional - will fallback if installation fails)
+ta>=0.10.0                        # Technical analysis indicators
+
+# Development and Utilities (Optional)
+jupyter>=1.0.0                    # Jupyter notebooks for experimentation
+ipykernel>=6.0.0                  # Jupyter kernel support
+
+# Optional Advanced Dependencies
+# Uncomment if needed for specific features:
+
+# GPU Acceleration (if not using tensorflow[cuda])
+# tensorflow-gpu>=2.15.0
+
+# Alternative Technical Analysis
+# TA-Lib>=0.4.0                   # Requires separate C library installation
+
+# Financial Data Sources
+# yfinance>=0.2.0                 # Yahoo Finance API
+# ccxt>=3.0.0                     # Cryptocurrency exchange APIs
+
+# Additional Visualization
+# seaborn>=0.12.0                 # Statistical data visualization
+# bokeh>=2.0.0                    # Interactive visualization
+
+# Performance Monitoring
+# psutil>=5.0.0                   # System resource monitoring
+# memory_profiler>=0.60.0         # Memory usage profiling
+
+# Export and Reporting
+# openpyxl>=3.0.0                 # Excel file support
+# fpdf>=2.0.0                     # PDF generation
+
+# Web Scraping (if needed for data collection)
+# requests>=2.28.0                # HTTP library
+# beautifulsoup4>=4.11.0          # HTML parsing
+
+# Deployment and Production
+# gunicorn>=20.0.0                # WSGI HTTP Server
+# docker>=6.0.0                   # Containerization support

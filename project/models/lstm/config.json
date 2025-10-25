@@ -1,0 +1,73 @@
+{
+  "csv": "/mnt/c/M2_IPSSI_Korniti/A-IA-ML/LSTM3/BTC-TRAD/BTC-2017min.csv",
+  "symbol": "BTC/USD",
+  "date_col": "date",
+  "freq": "5T",
+  "look_back": 180,
+  "epochs": 50,
+  "batch_size": 256,
+  "lstm_units": 128,
+  "train_size": 0.7,
+  "val_size": 0.15,
+  "seed": 42,
+  "features": [
+    "open",
+    "high",
+    "low",
+    "close",
+    "ma_10",
+    "ma_50",
+    "ema_20",
+    "rsi_14",
+    "volatility",
+    "volatility_5",
+    "atr_14",
+    "roc_10",
+    "pct_b",
+    "position_in_bar",
+    "price_momentum",
+    "ma_ratio",
+    "ema_distance",
+    "Volume BTC",
+    "vol_log",
+    "vol_ma",
+    "vol_ratio",
+    "Volume USD"
+  ],
+  "target": "ret5",
+  "splits_sizes": {
+    "train": 73584,
+    "val": 15768,
+    "test": 15768
+  },
+  "training_time": {
+    "total_seconds": 855.8925943374634,
+    "avg_epoch_seconds": 50.99379998445511
+  },
+  "scores_val": {
+    "MAE": 21.210329055786133,
+    "RMSE": 31.527075378689883,
+    "MAPE": 0.4264613191747182,
+    "Direction_Acc": 54.53204182436333,
+    "Correlation": 0.27425047755241394
+  },
+  "scores_test": {
+    "MAE": 92.74742889404297,
+    "RMSE": 146.5252684586348,
+    "MAPE": 0.7416874619061312,
+    "Direction_Acc": 53.43511450381679,
+    "Correlation": 0.260585755109787
+  },
+  "scores_baseline_test": {
+    "MAE": 93.30650329589844,
+    "RMSE": 147.10359869833232,
+    "MAPE": 0.7458532781792401
+  },
+  "success_criteria": [
+    "\u2705 MAE < baseline",
+    "\u2705 RMSE < baseline",
+    "\u274c Direction = 53.4% < 55%",
+    "\u2705 Corr\u00e9lation = 0.261 \u2265 0.2"
+  ],
+  "success_count": "3/4"
+}
